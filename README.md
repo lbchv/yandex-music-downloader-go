@@ -27,7 +27,7 @@ CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go build -o ymd-windows-amd64.exe ./cmd/
 Из корня репозитория:
 
 ```sh
-docker build -t ymd app_go
+docker build -t ymd .
 docker run --rm -v "$PWD/music:/downloads" ymd --help
 ```
 
